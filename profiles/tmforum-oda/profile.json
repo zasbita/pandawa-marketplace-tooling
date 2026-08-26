@@ -1,0 +1,6 @@
+{
+  "id": "tmforum-oda",
+  "name": "TM Forum ODA Constitution",
+  "description": "Reusable TM Forum Open Digital Architecture constitution framework: API governance, DDD, CQRS, event-driven patterns for BSS/OSS systems",
+  "version": "1.0.0"
+}

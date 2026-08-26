@@ -1,0 +1,6 @@
+{
+  "id": "support-service",
+  "name": "Support Service Constitution",
+  "description": "NestJS backend + Vue 3 Module Federation frontend constitution for support service teams. Status: Draft",
+  "version": "0.1.0"
+}

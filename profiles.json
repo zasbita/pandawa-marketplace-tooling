@@ -1,0 +1,16 @@
+{
+  "profiles": [
+    {
+      "id": "tmforum-oda",
+      "path": "profiles/tmforum-oda"
+    },
+    {
+      "id": "tmforum-oda-door-v3",
+      "path": "profiles/tmforum-oda-door-v3"
+    },
+    {
+      "id": "support-service",
+      "path": "profiles/support-service"
+    }
+  ]
+}

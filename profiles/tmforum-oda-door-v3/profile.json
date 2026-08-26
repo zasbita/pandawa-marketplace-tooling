@@ -1,0 +1,6 @@
+{
+  "id": "tmforum-oda-door-v3",
+  "name": "TM Forum ODA Design DOOR v3",
+  "description": "Everything in tmforum-oda, plus DOOR v3 design system — NestJS, CQRS, React MFE, Module Federation",
+  "version": "1.0.0"
+}

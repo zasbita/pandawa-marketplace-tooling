@@ -1,0 +1,21 @@
+{
+  "name": "pandawa",
+  "metadata": {
+    "description": "Pandawa marketplace - skills and governance plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "pandawa-core",
+      "category": "skill",
+      "description": "Pandawa core skills",
+      "version": "0.32.0"
+    },
+    {
+      "name": "tmf-oda-constitution",
+      "category": "governance",
+      "description": "TM Forum ODA constitution governance",
+      "version": "1.0.0"
+    }
+  ]
+}
